@@ -1,0 +1,12 @@
+[wokwi]
+version = 1
+firmware = ".pio/build/esp32dev/firmware.bin"
+elf = ".pio/build/esp32dev/firmware.elf"
+
+# GPS 自定义芯片暂时停用：本机 wasi-sdk 的 clang 无法运行（0xC0000005），
+# 生成不了 gps.chip.wasm。缺这个文件时 Wokwi 会启动失败，所以先注释掉。
+# 等拿到 gps.chip.wasm 后取消注释，并在 diagram.json 里加回 chip-gps 元件。
+#
+# [[chip]]
+# name = "gps"
+# binary = "gps.chip.wasm"

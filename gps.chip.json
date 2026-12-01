@@ -1,0 +1,5 @@
+{
+  "name": "gps",
+  "author": "deepseek-harness",
+  "pins": ["VCC", "GND", "TX", "RX"]
+}
